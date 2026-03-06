@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/running-exercise-app/static/css/main.f855e6bc.css",
+    "main.js": "/running-exercise-app/static/js/main.1663b2e5.js",
+    "static/js/453.6af1be22.chunk.js": "/running-exercise-app/static/js/453.6af1be22.chunk.js",
+    "index.html": "/running-exercise-app/index.html",
+    "main.f855e6bc.css.map": "/running-exercise-app/static/css/main.f855e6bc.css.map",
+    "main.1663b2e5.js.map": "/running-exercise-app/static/js/main.1663b2e5.js.map",
+    "453.6af1be22.chunk.js.map": "/running-exercise-app/static/js/453.6af1be22.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.1663b2e5.js"
+  ]
+}
